@@ -1,0 +1,1134 @@
+[
+  {
+    "id": "q01",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "What was Multiverse originally called?",
+    "options": [
+      "BlackHat",
+      "WhiteHat",
+      "GreyHat",
+      "BlueHat"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "search: company basics"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Name inspired by ethical hackers."
+  },
+  {
+    "id": "q02",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "In which year was Multiverse founded?",
+    "options": [
+      "2012",
+      "2014",
+      "2016",
+      "2018"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "search: company basics"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Founded by Euan Blair and Sophie Adelman."
+  },
+  {
+    "id": "q03",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 6,
+    "question": "In which city is Multiverse headquartered?",
+    "options": [
+      "Berlin",
+      "London",
+      "New York",
+      "Dublin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "search: company basics",
+      "The Next Web (May 2026)",
+      "search: StackFuel deal",
+      "Built In (June 2022)",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q04",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 7,
+    "question": "Who is the founder and CEO of Multiverse?",
+    "options": [
+      "Reid Hoffman",
+      "Sal Khan",
+      "Daphne Koller",
+      "Euan Blair"
+    ],
+    "answer": 3,
+    "source": "https://www.multiverse.io/blog/multiverse-to-deliver-ai-skills-to-100-000-german-workers-through-acquisition-of-stackfuel",
+    "found_in": [
+      "Wikipedia",
+      "Multiverse blog (StackFuel deal)",
+      "The Next Web (May 2026)",
+      "search: company basics",
+      "IT Brief (27 Oct 2026)",
+      "multiverse.io About page",
+      "Multiverse press and media page"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q05",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "In which year did WhiteHat rebrand as Multiverse?",
+    "options": [
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "search: company basics"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source."
+  },
+  {
+    "id": "q06",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 7,
+    "question": "Which Berlin-based company joined Multiverse in 2026?",
+    "options": [
+      "Le Wagon",
+      "StackFuel",
+      "Ironhack",
+      "Springboard"
+    ],
+    "answer": 1,
+    "source": "https://www.multiverse.io/blog/multiverse-to-deliver-ai-skills-to-100-000-german-workers-through-acquisition-of-stackfuel",
+    "found_in": [
+      "Multiverse blog (StackFuel deal)",
+      "Multiverse blog (4 Feb 2026)",
+      "The Next Web (May 2026)",
+      "search: StackFuel deal",
+      "stackfuel.com",
+      "multiverse.io About page",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q07",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 4,
+    "question": "What is the name of Multiverse's AI coach?",
+    "options": [
+      "Orion",
+      "Nova",
+      "Atlas",
+      "Titan"
+    ],
+    "answer": 2,
+    "source": "https://thenextweb.com/news/ultiverse-70-million-schroders-ai-adoption-europe",
+    "found_in": [
+      "The Next Web (May 2026)",
+      "search: Mastry and Atlas",
+      "Multiverse blog: Atlas evolved (Dec 2025)",
+      "multiverse.io About page"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q08",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 5,
+    "question": "What is the name of Multiverse's newest platform, introduced in 2026?",
+    "options": [
+      "Maestro",
+      "Mastery",
+      "Mentor",
+      "Mastry"
+    ],
+    "answer": 3,
+    "source": "https://www.multiverse.io",
+    "found_in": [
+      "multiverse.io homepage",
+      "search: Mastry and Atlas",
+      "IT Brief (27 Oct 2026)",
+      "multiverse.io About page",
+      "Multiverse press and media page"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Spelled Mastry, without the second e."
+  },
+  {
+    "id": "q09",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 3,
+    "question": "Multiverse describes itself as 'the AI ...'?",
+    "options": [
+      "Adoption Layer",
+      "Factory",
+      "Gateway",
+      "Academy"
+    ],
+    "answer": 0,
+    "source": "https://www.multiverse.io",
+    "found_in": [
+      "multiverse.io homepage",
+      "search: Mastry and Atlas",
+      "multiverse.io About page"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Homepage wording: the AI Adoption Layer."
+  },
+  {
+    "id": "q10",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Which German agency's Bildungsgutschein can fund StackFuel programmes?",
+    "options": [
+      "Bundesbank",
+      "Agentur für Arbeit",
+      "KfW",
+      "Deutsche Bahn"
+    ],
+    "answer": 1,
+    "source": "https://www.stackfuel.com",
+    "found_in": [
+      "stackfuel.com"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q11",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 4,
+    "question": "In which German city is StackFuel based?",
+    "options": [
+      "Munich",
+      "Hamburg",
+      "Cologne",
+      "Berlin"
+    ],
+    "answer": 3,
+    "source": "https://www.stackfuel.com",
+    "found_in": [
+      "search: StackFuel deal",
+      "The Next Web (May 2026)",
+      "stackfuel.com",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q12",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Multiverse started as a platform for companies to recruit school leavers into what?",
+    "options": [
+      "Apprenticeships",
+      "Internships",
+      "Bootcamps",
+      "Gap years"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q13",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 5,
+    "question": "How many German workers do Multiverse and StackFuel aim to train in AI skills?",
+    "options": [
+      "10,000",
+      "50,000",
+      "100,000",
+      "1,000,000"
+    ],
+    "answer": 2,
+    "source": "https://www.prnewswire.com/de/news-releases/multiverse-to-deliver-ai-skills-to-100-000-german-workers-through-acquisition-of-stackfuel-302670991.html",
+    "found_in": [
+      "Multiverse blog (StackFuel deal)",
+      "Multiverse blog (4 Feb 2026)",
+      "The Next Web (May 2026)",
+      "search: StackFuel deal",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q14",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "Which part of Mastry identifies skills gaps?",
+    "options": [
+      "Gap Finder",
+      "Skills Scan",
+      "Talent Map",
+      "Skills Radar"
+    ],
+    "answer": 1,
+    "source": "https://www.multiverse.io",
+    "found_in": [
+      "multiverse.io homepage",
+      "search: Mastry and Atlas"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Homepage panel."
+  },
+  {
+    "id": "q15",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "StackFuel's online training is described as 100% what?",
+    "options": [
+      "In person",
+      "Hybrid",
+      "Outdoors",
+      "Online"
+    ],
+    "answer": 3,
+    "source": "https://www.stackfuel.com",
+    "found_in": [
+      "stackfuel.com",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q16",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Atlas, Multiverse's AI coach, was originally built on which kind of model to help learners think critically?",
+    "options": [
+      "Socratic",
+      "Gamified",
+      "Spaced-repetition",
+      "Peer-review"
+    ],
+    "answer": 0,
+    "source": "https://www.multiverse.io/blog/atlas-evolved",
+    "found_in": [
+      "Multiverse blog: Atlas evolved (Dec 2025)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "From the 15 December 2025 post. Single source."
+  },
+  {
+    "id": "q17",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "Which UK roadside assistance company works with Multiverse on apprenticeships?",
+    "options": [
+      "RAC",
+      "The AA",
+      "Green Flag",
+      "Halfords"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "The Next Web (May 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source."
+  },
+  {
+    "id": "q18",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 6,
+    "question": "What does StackFuel mainly teach?",
+    "options": [
+      "Graphic design",
+      "Law",
+      "Data and AI",
+      "Hospitality"
+    ],
+    "answer": 2,
+    "source": "https://www.stackfuel.com",
+    "found_in": [
+      "Multiverse blog (StackFuel deal)",
+      "Multiverse blog (4 Feb 2026)",
+      "stackfuel.com",
+      "search: StackFuel deal",
+      "The Next Web (May 2026)",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q19",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Which of these is a StackFuel programme?",
+    "options": [
+      "Nursing Basics",
+      "Interior Design",
+      "Data Engineering",
+      "Culinary Arts"
+    ],
+    "answer": 2,
+    "source": "https://www.stackfuel.com",
+    "found_in": [
+      "stackfuel.com"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q20",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 5,
+    "question": "In which year did Multiverse reach unicorn status?",
+    "options": [
+      "2019",
+      "2020",
+      "2022",
+      "2023"
+    ],
+    "answer": 2,
+    "source": "https://builtin.com/articles/multiverse-1b-valuation-220m",
+    "found_in": [
+      "Wikipedia",
+      "search: funding rounds",
+      "The Next Web (May 2026)",
+      "search: company basics",
+      "Built In (June 2022)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Series D of 220 million dollars in June 2022."
+  },
+  {
+    "id": "q21",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 3,
+    "question": "Which investor led Multiverse's 2026 funding round?",
+    "options": [
+      "SoftBank",
+      "Sequoia",
+      "Schroders Capital",
+      "Tiger Global"
+    ],
+    "answer": 2,
+    "source": "https://thenextweb.com/news/ultiverse-70-million-schroders-ai-adoption-europe",
+    "found_in": [
+      "The Next Web (May 2026)",
+      "search: funding rounds",
+      "IT Brief (27 Oct 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Confirmed by tech.eu and Dealroom."
+  },
+  {
+    "id": "q22",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 3,
+    "question": "How much did Multiverse raise in its May 2026 round?",
+    "options": [
+      "$20 million",
+      "$70 million",
+      "$220 million",
+      "$500 million"
+    ],
+    "answer": 1,
+    "source": "https://tech.eu/2026/05/15/euan-blair-s-multiverse-raises-70m-at-2-1bn-valuation/",
+    "found_in": [
+      "Wikipedia",
+      "The Next Web (May 2026)",
+      "search: funding rounds"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q23",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 5,
+    "question": "What valuation did Multiverse reach with its 2026 round?",
+    "options": [
+      "$1.1 billion",
+      "$1.7 billion",
+      "$2.1 billion",
+      "$3.5 billion"
+    ],
+    "answer": 2,
+    "source": "https://tech.eu/2026/05/15/euan-blair-s-multiverse-raises-70m-at-2-1bn-valuation/",
+    "found_in": [
+      "Wikipedia",
+      "The Next Web (May 2026)",
+      "search: funding rounds",
+      "search: company basics",
+      "IT Brief (27 Oct 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q24",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 5,
+    "question": "What valuation did Multiverse's 2022 Series D reach?",
+    "options": [
+      "$0.7 billion",
+      "$2.7 billion",
+      "$1.7 billion",
+      "$4 billion"
+    ],
+    "answer": 2,
+    "source": "https://builtin.com/articles/multiverse-1b-valuation-220m",
+    "found_in": [
+      "Wikipedia",
+      "The Next Web (May 2026)",
+      "search: funding rounds",
+      "search: company basics",
+      "Built In (June 2022)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Raised $220 million."
+  },
+  {
+    "id": "q25",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 4,
+    "question": "In which month was the acquisition of StackFuel announced?",
+    "options": [
+      "October 2025",
+      "January 2026",
+      "April 2026",
+      "July 2026"
+    ],
+    "answer": 1,
+    "source": "https://www.prnewswire.com/de/news-releases/multiverse-to-deliver-ai-skills-to-100-000-german-workers-through-acquisition-of-stackfuel-302670991.html",
+    "found_in": [
+      "Multiverse blog (StackFuel deal)",
+      "search: StackFuel deal",
+      "The Next Web (May 2026)",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Press release 27 January 2026, coverage 28 to 29 January. The Multiverse blog repost is dated 4 February."
+  },
+  {
+    "id": "q26",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Multiverse says it has passed what level of annual revenue?",
+    "options": [
+      "$10 million",
+      "$50 million",
+      "$100 million",
+      "$500 million"
+    ],
+    "answer": 2,
+    "source": "https://www.multiverse.io/blog/joining-forces-to-shape-the-future-of-work",
+    "found_in": [
+      "Multiverse blog (4 Feb 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Stated in the February 2026 blog post."
+  },
+  {
+    "id": "q27",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "In April 2024 Multiverse acquired SearchLight. What does SearchLight do?",
+    "options": [
+      "Weather forecasting",
+      "Recruitment software",
+      "Payment processing",
+      "Video streaming"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source. US recruitment software company."
+  },
+  {
+    "id": "q28",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "In September 2022 Multiverse was granted a licence to do what?",
+    "options": [
+      "Award degrees",
+      "Run its own schools",
+      "Issue visas",
+      "Sell insurance"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "Multiverse press and media page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source."
+  },
+  {
+    "id": "q29",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 3,
+    "question": "Multiverse wants the UK to have the most AI-enabled workforce in which group of countries by 2030?",
+    "options": [
+      "G20",
+      "G7",
+      "OECD",
+      "EU"
+    ],
+    "answer": 1,
+    "source": "https://www.multiverse.io",
+    "found_in": [
+      "multiverse.io homepage",
+      "multiverse.io About page",
+      "Multiverse press and media page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Workforce 2030 card on the homepage."
+  },
+  {
+    "id": "q30",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "Mastry's built-in AI guide works inside which tools that staff already use?",
+    "options": [
+      "Claude and Microsoft Copilot",
+      "Slack and Zoom",
+      "Excel and Word only",
+      "Notion and Figma"
+    ],
+    "answer": 0,
+    "source": "https://itbrief.co.uk/story/multiverse-launches-mastry-to-challenge-ai-consultancies",
+    "found_in": [
+      "IT Brief (27 Oct 2026)",
+      "Multiverse press and media page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Named in the IT Brief article and on the Multiverse press page."
+  },
+  {
+    "id": "q31",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 4,
+    "question": "Which German accreditation lets StackFuel offer government-funded training?",
+    "options": [
+      "TÜV",
+      "AZAV",
+      "DIN 77",
+      "ISO 9001"
+    ],
+    "answer": 1,
+    "source": "https://www.multiverse.io/blog/joining-forces-to-shape-the-future-of-work",
+    "found_in": [
+      "Multiverse blog (StackFuel deal)",
+      "Multiverse blog (4 Feb 2026)",
+      "stackfuel.com",
+      "search: StackFuel deal"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Also on stackfuel.com."
+  },
+  {
+    "id": "q32",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Which Multiverse product tripled its daily active users over the past year, according to 2026 coverage?",
+    "options": [
+      "Atlas",
+      "Skills Scan",
+      "Mastry",
+      "Impact Hub"
+    ],
+    "answer": 0,
+    "source": "https://thenextweb.com/news/ultiverse-70-million-schroders-ai-adoption-europe",
+    "found_in": [
+      "The Next Web (May 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source."
+  },
+  {
+    "id": "q33",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 3,
+    "question": "What is the name of Mastry's built-in AI guide?",
+    "options": [
+      "Max",
+      "Mae",
+      "Mia",
+      "Milo"
+    ],
+    "answer": 1,
+    "source": "https://itbrief.co.uk/story/multiverse-launches-mastry-to-challenge-ai-consultancies",
+    "found_in": [
+      "IT Brief (27 Oct 2026)",
+      "Multiverse press and media page",
+      "search: Mastry and Atlas"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Named in the IT Brief article and on the Multiverse press page."
+  },
+  {
+    "id": "q34",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 4,
+    "question": "Multiverse claims more than £2bn in what for its employers?",
+    "options": [
+      "Verified ROI",
+      "Tax savings",
+      "Revenue",
+      "Donations"
+    ],
+    "answer": 0,
+    "source": "https://thenextweb.com/news/ultiverse-70-million-schroders-ai-adoption-europe",
+    "found_in": [
+      "multiverse.io homepage",
+      "The Next Web (May 2026)",
+      "multiverse.io About page",
+      "Multiverse press and media page"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Also on the homepage."
+  },
+  {
+    "id": "q35",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Which UK levy can employers use to fund Multiverse programmes, according to its About page?",
+    "options": [
+      "Growth & Skills Levy",
+      "Green Levy",
+      "Digital Services Tax",
+      "Skills Bonus"
+    ],
+    "answer": 0,
+    "source": "https://www.multiverse.io/en-GB/about",
+    "found_in": [
+      "multiverse.io About page"
+    ],
+    "confidence": "medium",
+    "needs_review": true,
+    "note": "Formerly called Apprenticeship Levy. The homepage still links an Apprenticeship Levy guide. Decide which name you want to defend."
+  },
+  {
+    "id": "q36",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "After the acquisition, StackFuel became what within Multiverse?",
+    "options": [
+      "Multiverse Germany",
+      "Multiverse Labs Berlin",
+      "StackFuel Academy",
+      "Multiverse DACH"
+    ],
+    "answer": 0,
+    "source": "https://www.multiverse.io/en-GB/about",
+    "found_in": [
+      "multiverse.io About page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "About page: acquired StackFuel, which became Multiverse Germany."
+  },
+  {
+    "id": "q37",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "In which period did Multiverse report its first cash-positive quarter?",
+    "options": [
+      "Oct to Dec 2025",
+      "Jan to Mar 2026",
+      "Apr to Jun 2026",
+      "Not yet"
+    ],
+    "answer": 1,
+    "source": "https://thenextweb.com/news/ultiverse-70-million-schroders-ai-adoption-europe",
+    "found_in": [
+      "Wikipedia",
+      "The Next Web (May 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "Also in Wikipedia."
+  },
+  {
+    "id": "q38",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "By how much did Multiverse's revenue grow year on year, according to 2026 coverage?",
+    "options": [
+      "10%",
+      "25%",
+      "50%",
+      "150%"
+    ],
+    "answer": 2,
+    "source": "https://thenextweb.com/news/ultiverse-70-million-schroders-ai-adoption-europe",
+    "found_in": [
+      "The Next Web (May 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source."
+  },
+  {
+    "id": "q39",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "In November 2026 Multiverse announced a partnership to develop AI skills with which law firm?",
+    "options": [
+      "Clifford Chance",
+      "Linklaters",
+      "Freshfields",
+      "Slaughter and May"
+    ],
+    "answer": 1,
+    "source": "https://www.multiverse.io/en-GB/info/press-and-media",
+    "found_in": [
+      "Multiverse press and media page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Press page, 20 November 2026. Described as a pilot. Single source."
+  },
+  {
+    "id": "q40",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "Which Multiverse report analysed 14,500 workers across 16 industries?",
+    "options": [
+      "Workforce Pulse",
+      "AI Readiness Index",
+      "Talent Barometer",
+      "Skills Intelligence Report"
+    ],
+    "answer": 3,
+    "source": "https://www.multiverse.io/skills-intelligence-report-2025",
+    "found_in": [
+      "multiverse.io homepage",
+      "search: Skills Intelligence Report"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "2025 edition."
+  },
+  {
+    "id": "q41",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "What was Multiverse valued at before its 2022 Series D?",
+    "options": [
+      "$275 million",
+      "$575 million",
+      "$875 million",
+      "$1.2 billion"
+    ],
+    "answer": 2,
+    "source": "https://builtin.com/articles/multiverse-1b-valuation-220m",
+    "found_in": [
+      "Built In (June 2022)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Built In: the Series D doubled the valuation within eight months. Single source."
+  },
+  {
+    "id": "q42",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "What share of German companies provide AI training to all employees, according to Multiverse's 2026 post?",
+    "options": [
+      "5%",
+      "15%",
+      "35%",
+      "61%"
+    ],
+    "answer": 0,
+    "source": "https://www.multiverse.io/blog/joining-forces-to-shape-the-future-of-work",
+    "found_in": [
+      "Multiverse blog (4 Feb 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "61% is the share of German employees who say they want AI training."
+  },
+  {
+    "id": "q43",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "How many unfilled IT roles in data and AI could Germany face by 2040, according to Multiverse's 2026 post?",
+    "options": [
+      "66,000",
+      "160,000",
+      "Over 660,000",
+      "1.6 million"
+    ],
+    "answer": 2,
+    "source": "https://www.multiverse.io/blog/joining-forces-to-shape-the-future-of-work",
+    "found_in": [
+      "Multiverse blog (4 Feb 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q44",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "In which EU initiative does Multiverse take part?",
+    "options": [
+      "Horizon Europe",
+      "Gaia-X",
+      "EU-AI Champions Initiative",
+      "Digital Europe Programme"
+    ],
+    "answer": 2,
+    "source": "https://www.prnewswire.com/de/news-releases/multiverse-to-deliver-ai-skills-to-100-000-german-workers-through-acquisition-of-stackfuel-302670991.html",
+    "found_in": [
+      "Multiverse blog (StackFuel deal)",
+      "Invest in Berlin (28 Jan 2026)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": ""
+  },
+  {
+    "id": "q45",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Multiverse says it trains what share of the UK's data and AI apprentices?",
+    "options": [
+      "One-tenth",
+      "One-third",
+      "Half",
+      "Two-thirds"
+    ],
+    "answer": 1,
+    "source": "https://www.multiverse.io/en-GB/about",
+    "found_in": [
+      "multiverse.io About page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Company claim from the About page."
+  },
+  {
+    "id": "q46",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Which video-creation partner is embedded in Multiverse's AI Learner Toolkit?",
+    "options": [
+      "Synthesia",
+      "Canva",
+      "Loom",
+      "Descript"
+    ],
+    "answer": 0,
+    "source": "https://www.multiverse.io/en-GB/about",
+    "found_in": [
+      "multiverse.io About page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "About page. Check that the toolkit still lists Synthesia."
+  },
+  {
+    "id": "q47",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "In the Skills Intelligence Report 2025, what share of surveyed workers used generative AI tools?",
+    "options": [
+      "23%",
+      "43%",
+      "63%",
+      "83%"
+    ],
+    "answer": 0,
+    "source": "https://www.personneltoday.com/?p=336117",
+    "found_in": [
+      "search: Skills Intelligence Report"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Nine in ten wanted to improve their skills in this area."
+  },
+  {
+    "id": "q48",
+    "points": 2,
+    "difficulty": "medium",
+    "hits": 2,
+    "question": "How much did Multiverse raise in September 2021?",
+    "options": [
+      "$30 million",
+      "$130 million",
+      "$330 million",
+      "$530 million"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Multiverse_(company)",
+    "found_in": [
+      "Wikipedia",
+      "Built In (June 2022)"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Single source. About 97 million pounds."
+  },
+  {
+    "id": "q49",
+    "points": 3,
+    "difficulty": "hard",
+    "hits": 1,
+    "question": "Multiverse's Workforce 2030 takeaways cite a productivity gap between the most and least AI-fluent workers using the same tools. How big is it?",
+    "options": [
+      "Two times",
+      "Three times",
+      "Six times",
+      "Ten times"
+    ],
+    "answer": 2,
+    "source": "https://www.multiverse.io/en-GB/info/press-and-media",
+    "found_in": [
+      "Multiverse press and media page"
+    ],
+    "confidence": "medium",
+    "needs_review": false,
+    "note": "Published 30 October 2026. Single source."
+  },
+  {
+    "id": "q50",
+    "points": 1,
+    "difficulty": "easy",
+    "hits": 4,
+    "question": "How many learners does Multiverse cite on its 2026 Impact Hub card?",
+    "options": [
+      "4,000+",
+      "14,000+",
+      "40,000+",
+      "400,000+"
+    ],
+    "answer": 2,
+    "source": "https://www.multiverse.io",
+    "found_in": [
+      "multiverse.io homepage",
+      "multiverse.io About page",
+      "Multiverse press and media page",
+      "IT Brief (27 Oct 2026)"
+    ],
+    "confidence": "high",
+    "needs_review": false,
+    "note": "40,000+ appears on the homepage, the About page, the press page and in IT Brief."
+  }
+]
