@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multiverse Trivia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="brand">Multiverse Trivia</header>
+
+  <main>
+    <section id="start" class="screen">
+      <h1>Who's playing?</h1>
+      <p class="sub">Three brave colleagues. Five questions each. One champion.</p>
+      <form id="start-form" autocomplete="off">
+        <label>Player 1 <input name="p0" maxlength="24" required></label>
+        <label>Player 2 <input name="p1" maxlength="24" required></label>
+        <label>Player 3 <input name="p2" maxlength="24" required></label>
+        <p id="start-error" class="error" role="alert"></p>
+        <button type="submit" class="primary">Start game</button>
+      </form>
+    </section>
+
+    <section id="question" class="screen" hidden>
+      <div class="turn-bar">
+        <span id="q-number"></span>
+        <span id="q-player" class="turn-name"></span>
+      </div>
+      <h2 id="q-text"></h2>
+      <div id="q-options" class="options"></div>
+      <div class="actions">
+        <button id="lock-in" class="primary" disabled>Lock in</button>
+      </div>
+      <ul id="progress" class="progress"></ul>
+    </section>
+
+    <section id="result" class="screen" hidden>
+      <h1 id="winner"></h1>
+      <ol id="scores" class="scores"></ol>
+      <div id="review" class="review"></div>
+      <div class="actions">
+        <button id="new-game" class="primary">New game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
