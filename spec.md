@@ -27,7 +27,7 @@ A small web game for a lunch-and-learn. Three colleagues play a trivia game abou
 ## Constraints
 
 - Runs locally with Docker. The backend and the frontend are separate containers. SQLite is the database.
-- Use these images, which are already in the local Docker cache: `python:3.12-slim` for the backend and `nginx:alpine` for the frontend. Do not pull other images.
+- Use these images: `python:3.12-slim` for the backend and `nginx:alpine` for the frontend. Do not pull other images.
 - One command starts everything.
 - No logins.
 - It must be readable on a shared screen: large text, high contrast.
